@@ -12,7 +12,7 @@
 ### 🚀 About Me
 
 <p align="center" style="font-size: 1.05rem; line-height: 1.7; max-width: 700px; color: #e4e4e7;">
-  Full-Stack Developer basé au <b>Maroc</b>, actuellement <b>stagiaire chez SOREC</b> où je construis des applications internes avec <b>Laravel</b> et <b>React</b>. 
+  Full-Stack Developer basé au <b>Maroc</b>. 
   <br/><br/>
   Je conçois des interfaces utilisateur <b>performantes, accessibles et élégantes</b> avec <b>TypeScript, React, Next.js</b> et <b>Tailwind CSS</b>, et j'architecte des APIs robustes en <b>Node.js, Laravel (PHP)</b> avec <b>PostgreSQL</b> / <b>MongoDB</b>.
   <br/><br/>
